@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VHP/VHP.vcxproj" Id="e1ff2150-1f2b-4a0a-92a2-758f8193cd8e" />
+</Solution>
